@@ -1,0 +1,745 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siddu Vinay Kumar | Java Full Stack Developer</title>
+  <meta name="description" content="Siddu Vinay Kumar — Java Full Stack Developer from Rajahmundry, AP. Expert in Spring Boot, REST APIs, JavaScript, MySQL. Open to opportunities." />
+  <meta name="keywords" content="Siddu Vinay Kumar, Java Full Stack Developer, Spring Boot, Portfolio, Web Developer, sidduvinaygolakoti" />
+  <meta name="author" content="Siddu Vinay Kumar" />
+  <meta property="og:title" content="Siddu Vinay Kumar | Java Full Stack Developer" />
+  <meta property="og:description" content="Premium interactive developer portfolio — Java, Spring Boot, JavaScript, MySQL." />
+  <meta property="og:image" content="assets/images/profile.jpg" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💻</text></svg>" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet" />
+
+  <!-- Three.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Devicons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════ LOADER ═══════════════ -->
+  <div id="loader" class="loader">
+    <canvas id="loaderCanvas"></canvas>
+    <div class="loader-ui">
+      <div class="loader-logo">
+        <span class="lb">&lt;</span><span class="ln">SVK</span><span class="lb">/&gt;</span>
+      </div>
+      <p class="loader-subtitle">Java Full Stack Developer</p>
+      <div class="loader-track">
+        <div class="loader-fill" id="loaderFill"></div>
+      </div>
+      <div class="loader-pct" id="loaderPct">0%</div>
+      <p class="loader-msg" id="loaderMsg">Initializing...</p>
+    </div>
+  </div>
+
+  <!-- ═══════════════ CUSTOM CURSOR ═══════════════ -->
+  <div id="cur" class="cur"></div>
+  <div id="curDot" class="cur-dot"></div>
+
+  <!-- ═══════════════ NAVBAR ═══════════════ -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-brand">
+        <span class="lb">&lt;</span>SVK<span class="lb">/&gt;</span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nl active">Home</a></li>
+        <li><a href="#about" class="nl">About</a></li>
+        <li><a href="#experience" class="nl">Experience</a></li>
+        <li><a href="#projects" class="nl">Projects</a></li>
+        <li><a href="#skills" class="nl">Skills</a></li>
+        <li><a href="#github" class="nl">GitHub</a></li>
+        <li><a href="#contact" class="nl">Contact</a></li>
+      </ul>
+      <a href="https://github.com/sidduvinaygolakoti" target="_blank" class="nav-gh-btn" id="navGhBtn">
+        <i class="fab fa-github"></i> GitHub
+      </a>
+      <button class="burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section id="home" class="hero">
+    <canvas id="heroCanvas" aria-hidden="true"></canvas>
+
+    <!-- Floating grid lines decoration -->
+    <div class="hero-grid-deco" aria-hidden="true"></div>
+
+    <div class="hero-wrap">
+      <!-- LEFT -->
+      <div class="hero-left">
+        <div class="hero-chip">
+          <span class="chip-dot"></span>
+          <span>Available for Opportunities</span>
+        </div>
+        <h1 class="hero-h1">
+          Hi, I'm<br />
+          <span class="hero-name-gradient">Siddu Vinay Kumar</span>
+        </h1>
+        <div class="hero-typed-row">
+          <span class="typed-arrow">&gt;&nbsp;</span>
+          <span id="typedEl" class="typed-el"></span>
+          <span class="typed-cur">|</span>
+        </div>
+        <p class="hero-bio">
+          B.Sc Mathematics (Honors) student with hands-on experience building
+          full-stack applications using <em>Java</em>, <em>Spring Boot</em>,
+          <em>JavaScript</em>, HTML, CSS &amp; MySQL. Passionate about clean
+          code and scalable architectures.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-glow" id="heroViewProjects">
+            <i class="fas fa-rocket"></i> View Projects
+          </a>
+          <a href="https://github.com/sidduvinaygolakoti" target="_blank" class="btn btn-outline" id="heroGitHub">
+            <i class="fab fa-github"></i> GitHub Profile
+          </a>
+          <a href="https://github.com/sidduvinaygolakoti/siddu-resume" target="_blank" class="btn btn-ghost" id="heroResume">
+            <i class="fas fa-download"></i> Resume
+          </a>
+          <a href="#contact" class="btn btn-ghost" id="heroContact">
+            <i class="fas fa-paper-plane"></i> Contact
+          </a>
+        </div>
+        <div class="hero-socials">
+          <a href="mailto:sidduvinay100@gmail.com" class="s-ico" id="heroEmail" title="Email"><i class="fas fa-envelope"></i></a>
+          <a href="https://github.com/sidduvinaygolakoti" target="_blank" class="s-ico" id="heroGH" title="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://linkedin.com" target="_blank" class="s-ico" id="heroLI" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <!-- RIGHT: Profile -->
+      <div class="hero-right">
+        <div class="profile-orb">
+          <svg class="orb-svg orb-outer" viewBox="0 0 400 400" aria-hidden="true">
+            <circle cx="200" cy="200" r="190" fill="none" stroke="rgba(0,212,255,0.25)" stroke-width="1" stroke-dasharray="8 12"/>
+          </svg>
+          <svg class="orb-svg orb-mid" viewBox="0 0 340 340" aria-hidden="true">
+            <circle cx="170" cy="170" r="162" fill="none" stroke="rgba(124,58,237,0.3)" stroke-width="1" stroke-dasharray="4 6"/>
+          </svg>
+          <div class="profile-photo-frame">
+            <img src="assets/images/profile.jpg" alt="Siddu Vinay Kumar — Java Full Stack Developer" class="profile-photo" loading="eager" />
+          </div>
+          <!-- Floating tech bubbles -->
+          <div class="tech-bubble tb1"><i class="devicon-java-plain colored"></i><span>Java</span></div>
+          <div class="tech-bubble tb2"><i class="devicon-spring-plain colored"></i><span>Spring Boot</span></div>
+          <div class="tech-bubble tb3"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
+          <div class="tech-bubble tb4"><i class="devicon-mysql-plain colored"></i><span>MySQL</span></div>
+          <div class="tech-bubble tb5"><i class="fab fa-github"></i><span>7 Repos</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scroll cue -->
+    <div class="scroll-cue" aria-hidden="true">
+      <span>Scroll</span>
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ ABOUT ═══════════════ -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="sec-head">
+        <code class="sec-tag">// about_me.java</code>
+        <h2 class="sec-title">Who I Am</h2>
+        <div class="sec-divider"></div>
+      </div>
+
+      <div class="about-grid">
+        <!-- Card left -->
+        <div class="about-card glass" data-reveal="left">
+          <div class="about-photo-wrap">
+            <img src="assets/images/profile.jpg" alt="Siddu Vinay Kumar" class="about-photo" />
+            <div class="about-status-badge">
+              <span class="s-pulse"></span> Open to Work
+            </div>
+          </div>
+          <div class="about-meta">
+            <div class="meta-row"><i class="fas fa-map-marker-alt"></i><span>Rajahmundry, Andhra Pradesh</span></div>
+            <div class="meta-row"><i class="fas fa-envelope"></i><a href="mailto:sidduvinay100@gmail.com">sidduvinay100@gmail.com</a></div>
+            <div class="meta-row"><i class="fas fa-graduation-cap"></i><span>B.Sc Mathematics (Honors)</span></div>
+            <div class="meta-row"><i class="fas fa-university"></i><span>Govt. College, Rajamahendravaram</span></div>
+            <div class="meta-row"><i class="fab fa-github"></i><a href="https://github.com/sidduvinaygolakoti" target="_blank">sidduvinaygolakoti</a></div>
+          </div>
+        </div>
+
+        <!-- Content right -->
+        <div class="about-content" data-reveal="right">
+          <h3 class="about-h3">Passionate Developer &amp; Problem Solver</h3>
+          <p class="about-p">
+            I'm a Java Full Stack Developer currently pursuing B.Sc Mathematics (Honors) at
+            Government College (Autonomous), Rajamahendravaram. I combine strong mathematical
+            reasoning with modern development practices to build scalable, user-centric applications.
+          </p>
+          <p class="about-p">
+            My internship at <strong>IT Global</strong> gave me hands-on experience with
+            Spring Boot REST APIs, database architecture, and responsive UI development.
+            I have 7 public repositories on GitHub and I'm constantly expanding my technical horizon.
+          </p>
+
+          <!-- Stats -->
+          <div class="stat-row">
+            <div class="stat-box glass">
+              <div class="stat-ico"><i class="fas fa-code-branch"></i></div>
+              <span class="stat-num" data-target="7">0</span>
+              <span class="stat-lbl">GitHub Repos</span>
+            </div>
+            <div class="stat-box glass">
+              <div class="stat-ico"><i class="fas fa-layer-group"></i></div>
+              <span class="stat-num" data-target="3">0</span>
+              <span class="stat-lbl">Projects Built</span>
+            </div>
+            <div class="stat-box glass">
+              <div class="stat-ico"><i class="fas fa-briefcase"></i></div>
+              <span class="stat-num" data-target="1">0</span>
+              <span class="stat-lbl">Internship</span>
+            </div>
+            <div class="stat-box glass">
+              <div class="stat-ico"><i class="fas fa-star"></i></div>
+              <span class="stat-num" data-target="8" data-suffix=".85">0</span>
+              <span class="stat-lbl">CGPA</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ EXPERIENCE ═══════════════ -->
+  <section id="experience" class="section exp-section">
+    <div class="container">
+      <div class="sec-head">
+        <code class="sec-tag">// experience.json</code>
+        <h2 class="sec-title">Work Experience</h2>
+        <div class="sec-divider"></div>
+      </div>
+
+      <div class="exp-timeline">
+        <div class="exp-item" data-reveal="up">
+          <div class="exp-dot-col">
+            <div class="exp-dot"><i class="fas fa-briefcase"></i></div>
+            <div class="exp-line"></div>
+          </div>
+          <div class="exp-card glass">
+            <div class="exp-header">
+              <div class="exp-title-block">
+                <h3 class="exp-role">Java Full Stack Development Intern</h3>
+                <div class="exp-company"><i class="fas fa-building"></i> IT Global</div>
+              </div>
+              <div class="exp-badge"><i class="fas fa-calendar-alt"></i> Apr 2025 – Jul 2025</div>
+            </div>
+            <div class="exp-achievements">
+              <div class="ach"><i class="fas fa-check-circle"></i><span>Developed full-stack web applications using Java with Spring Boot MVC architecture</span></div>
+              <div class="ach"><i class="fas fa-check-circle"></i><span>Built and documented RESTful APIs integrated with frontend JavaScript clients</span></div>
+              <div class="ach"><i class="fas fa-check-circle"></i><span>Designed and optimized MySQL database schemas with complex query logic</span></div>
+              <div class="ach"><i class="fas fa-check-circle"></i><span>Developed responsive UI components using HTML5, CSS3 and vanilla JavaScript</span></div>
+              <div class="ach"><i class="fas fa-check-circle"></i><span>Performed systematic debugging and performance tuning across the full stack</span></div>
+              <div class="ach"><i class="fas fa-check-circle"></i><span>Collaborated in Agile ceremonies — sprint planning, standups, and code reviews</span></div>
+            </div>
+            <div class="exp-tags">
+              <span class="tag">Java</span>
+              <span class="tag">Spring Boot</span>
+              <span class="tag">MySQL</span>
+              <span class="tag">REST API</span>
+              <span class="tag">JavaScript</span>
+              <span class="tag">HTML/CSS</span>
+              <span class="tag">Postman</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ PROJECTS ═══════════════ -->
+  <section id="projects" class="section proj-section">
+    <div class="container">
+      <div class="sec-head">
+        <code class="sec-tag">// projects[]</code>
+        <h2 class="sec-title">Featured Projects</h2>
+        <div class="sec-divider"></div>
+        <p class="sec-sub">Real-world applications built from scratch</p>
+      </div>
+
+      <div class="proj-grid">
+
+        <!-- PROJECT 1 -->
+        <article class="proj-card glass" id="p1" data-reveal="up">
+          <div class="proj-img-wrap">
+            <img src="assets/images/proj-movie.png" alt="Siddu Movie Tickets — Online Movie Booking Platform" class="proj-img" loading="lazy" />
+            <div class="proj-img-overlay">
+              <a href="https://github.com/sidduvinaygolakoti/movietickets" target="_blank" class="proj-ov-btn" id="p1GH">
+                <i class="fab fa-github"></i> View Code
+              </a>
+              <a href="https://github.com/sidduvinaygolakoti/movietickets" target="_blank" class="proj-ov-btn proj-ov-demo" id="p1Demo">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-cat"><i class="fas fa-film"></i> Full Stack Web Application</div>
+            <h3 class="proj-title">Siddu Movie Tickets</h3>
+            <p class="proj-desc">Online movie ticket booking platform featuring user authentication, an interactive seat selection grid, real-time booking management, and a responsive checkout experience.</p>
+            <div class="proj-tech">
+              <span class="ptag"><i class="fab fa-html5"></i> HTML5</span>
+              <span class="ptag"><i class="fab fa-css3-alt"></i> CSS3</span>
+              <span class="ptag"><i class="fab fa-js"></i> JavaScript</span>
+              <span class="ptag"><i class="devicon-java-plain"></i> Java</span>
+              <span class="ptag"><i class="devicon-spring-plain"></i> Spring Boot</span>
+              <span class="ptag"><i class="devicon-mysql-plain"></i> MySQL</span>
+            </div>
+            <div class="proj-footer">
+              <a href="https://github.com/sidduvinaygolakoti/movietickets" target="_blank" class="proj-btn" id="p1GHBtn">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+              <a href="https://github.com/sidduvinaygolakoti/movietickets" target="_blank" class="proj-btn proj-btn-live" id="p1LiveBtn">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 2 -->
+        <article class="proj-card glass" id="p2" data-reveal="up" style="animation-delay:.12s">
+          <div class="proj-img-wrap">
+            <img src="assets/images/proj-reporter.png" alt="Local Problem Reporter — Community Platform" class="proj-img" loading="lazy" />
+            <div class="proj-img-overlay">
+              <a href="https://github.com/sidduvinaygolakoti/sidduproject" target="_blank" class="proj-ov-btn" id="p2GH">
+                <i class="fab fa-github"></i> View Code
+              </a>
+              <a href="https://github.com/sidduvinaygolakoti/sidduproject" target="_blank" class="proj-ov-btn proj-ov-demo" id="p2Demo">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-cat"><i class="fas fa-map-marked-alt"></i> Community Web Platform</div>
+            <h3 class="proj-title">Local Problem Reporter</h3>
+            <p class="proj-desc">Community-driven civic issue reporting platform. Users submit structured reports for local problems — infrastructure, sanitation, public safety — with category tagging and admin visibility.</p>
+            <div class="proj-tech">
+              <span class="ptag"><i class="fab fa-html5"></i> HTML5</span>
+              <span class="ptag"><i class="fab fa-css3-alt"></i> CSS3</span>
+              <span class="ptag"><i class="fab fa-js"></i> JavaScript</span>
+              <span class="ptag"><i class="fas fa-server"></i> Backend</span>
+              <span class="ptag"><i class="devicon-mysql-plain"></i> MySQL</span>
+            </div>
+            <div class="proj-footer">
+              <a href="https://github.com/sidduvinaygolakoti/sidduproject" target="_blank" class="proj-btn" id="p2GHBtn">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+              <a href="https://github.com/sidduvinaygolakoti/sidduproject" target="_blank" class="proj-btn proj-btn-live" id="p2LiveBtn">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- PROJECT 3 -->
+        <article class="proj-card glass" id="p3" data-reveal="up" style="animation-delay:.24s">
+          <div class="proj-img-wrap">
+            <img src="assets/images/proj-portfolio.png" alt="Portfolio Website" class="proj-img" loading="lazy" />
+            <div class="proj-img-overlay">
+              <a href="https://github.com/sidduvinaygolakoti" target="_blank" class="proj-ov-btn" id="p3GH">
+                <i class="fab fa-github"></i> View Code
+              </a>
+              <a href="#home" class="proj-ov-btn proj-ov-demo" id="p3Demo">
+                <i class="fas fa-external-link-alt"></i> Live Demo
+              </a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-cat"><i class="fas fa-user-circle"></i> Frontend Project</div>
+            <h3 class="proj-title">Portfolio Website</h3>
+            <p class="proj-desc">Premium interactive personal portfolio with 3D loader, particle animations, GSAP scroll effects, glassmorphism UI, typed text, and full responsive design across all devices.</p>
+            <div class="proj-tech">
+              <span class="ptag"><i class="fab fa-html5"></i> HTML5</span>
+              <span class="ptag"><i class="fab fa-css3-alt"></i> CSS3</span>
+              <span class="ptag"><i class="fab fa-js"></i> JavaScript</span>
+              <span class="ptag"><i class="fas fa-cube"></i> Three.js</span>
+              <span class="ptag"><i class="fas fa-bolt"></i> GSAP</span>
+            </div>
+            <div class="proj-footer">
+              <a href="https://github.com/sidduvinaygolakoti" target="_blank" class="proj-btn" id="p3GHBtn">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+              <a href="#home" class="proj-btn proj-btn-live" id="p3LiveBtn">
+                <i class="fas fa-external-link-alt"></i> This Site
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- BONUS: Netflix Clone -->
+        <article class="proj-card glass" id="p4" data-reveal="up" style="animation-delay:.36s">
+          <div class="proj-img-wrap proj-img-placeholder">
+            <div class="proj-placeholder-inner">
+              <i class="fab fa-html5" style="font-size:3rem;color:#e34f26"></i>
+              <span>Netflix Clone</span>
+            </div>
+            <div class="proj-img-overlay">
+              <a href="https://github.com/sidduvinaygolakoti/netflix-clone" target="_blank" class="proj-ov-btn" id="p4GH">
+                <i class="fab fa-github"></i> View Code
+              </a>
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-cat"><i class="fas fa-play-circle"></i> Frontend Project</div>
+            <h3 class="proj-title">Netflix Clone</h3>
+            <p class="proj-desc">A pixel-perfect Netflix UI clone built using HTML and CSS, demonstrating strong front-end layout skills, responsive design and modern CSS techniques.</p>
+            <div class="proj-tech">
+              <span class="ptag"><i class="fab fa-html5"></i> HTML5</span>
+              <span class="ptag"><i class="fab fa-css3-alt"></i> CSS3</span>
+            </div>
+            <div class="proj-footer">
+              <a href="https://github.com/sidduvinaygolakoti/netflix-clone" target="_blank" class="proj-btn" id="p4GHBtn">
+                <i class="fab fa-github"></i> GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ SKILLS ═══════════════ -->
+  <section id="skills" class="section skills-section">
+    <div class="container">
+      <div class="sec-head">
+        <code class="sec-tag">// skills.map()</code>
+        <h2 class="sec-title">Technical Arsenal</h2>
+        <div class="sec-divider"></div>
+      </div>
+
+      <div class="skills-master-grid">
+
+        <!-- Languages -->
+        <div class="skill-group glass" data-reveal="up">
+          <div class="sg-header"><i class="fas fa-code"></i><h3>Languages</h3></div>
+          <div class="skill-cards">
+            <div class="sk-card"><div class="sk-ico"><i class="devicon-java-plain colored"></i></div><span>Java</span><div class="sk-bar"><div class="sk-fill" data-w="88" style="--c:#f89820"></div></div></div>
+            <div class="sk-card"><div class="sk-ico"><i class="devicon-javascript-plain colored"></i></div><span>JavaScript</span><div class="sk-bar"><div class="sk-fill" data-w="83" style="--c:#f7df1e"></div></div></div>
+            <div class="sk-card"><div class="sk-ico"><i class="devicon-html5-plain colored"></i></div><span>HTML5</span><div class="sk-bar"><div class="sk-fill" data-w="92" style="--c:#e34f26"></div></div></div>
+            <div class="sk-card"><div class="sk-ico"><i class="devicon-css3-plain colored"></i></div><span>CSS3</span><div class="sk-bar"><div class="sk-fill" data-w="87" style="--c:#1572b6"></div></div></div>
+          </div>
+        </div>
+
+        <!-- Backend -->
+        <div class="skill-group glass" data-reveal="up" style="animation-delay:.1s">
+          <div class="sg-header"><i class="fas fa-server"></i><h3>Backend &amp; APIs</h3></div>
+          <div class="skill-cards">
+            <div class="sk-card"><div class="sk-ico"><i class="devicon-spring-plain colored"></i></div><span>Spring Boot</span><div class="sk-bar"><div class="sk-fill" data-w="85" style="--c:#6db33f"></div></div></div>
+            <div class="sk-card"><div class="sk-ico"><i class="fas fa-plug"></i></div><span>REST API</span><div class="sk-bar"><div class="sk-fill" data-w="82" style="--c:#00bcd4"></div></div></div>
+            <div class="sk-card"><div class="sk-ico"><i class="fas fa-leaf"></i></div><span>Spring Tools (STS)</span><div class="sk-bar"><div class="sk-fill" data-w="78" style="--c:#6db33f"></div></div></div>
+            <div class="sk-card"><div class="sk-ico"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="22" alt="Postman" /></div><span>Postman</span><div class="sk-bar"><div class="sk-fill" data-w="82" style="--c:#ff6c37"></div></div></div>
+          </div>
+        </div>
+
+        <!-- Database -->
+        <div class="skill-group glass" data-reveal="up" style="animation-delay:.2s">
+          <div class="sg-header"><i class="fas fa-database"></i><h3>Database</h3></div>
+          <div class="skill-cards">
+            <div class="sk-card"><div class="sk-ico"><i class="devicon-mysql-plain colored"></i></div><span>MySQL</span><div class="sk-bar"><div class="sk-fill" data-w="84" style="--c:#00758f"></div></div></div>
+          </div>
+          <div class="sg-header" style="margin-top:1.5rem"><i class="fas fa-tools"></i><h3>Dev Tools</h3></div>
+          <div class="skill-cards">
+            <div class="sk-card"><div class="sk-ico"><i class="devicon-git-plain colored"></i></div><span>Git</span><div class="sk-bar"><div class="sk-fill" data-w="82" style="--c:#f05032"></div></div></div>
+            <div class="sk-card"><div class="sk-ico"><i class="devicon-github-original"></i></div><span>GitHub</span><div class="sk-bar"><div class="sk-fill" data-w="80" style="--c:#ffffff"></div></div></div>
+            <div class="sk-card"><div class="sk-ico"><i class="devicon-vscode-plain colored"></i></div><span>VS Code</span><div class="sk-bar"><div class="sk-fill" data-w="92" style="--c:#007acc"></div></div></div>
+            <div class="sk-card"><div class="sk-ico"><i class="devicon-linux-plain"></i></div><span>Linux</span><div class="sk-bar"><div class="sk-fill" data-w="70" style="--c:#fcc624"></div></div></div>
+          </div>
+        </div>
+
+        <!-- AI & Cloud -->
+        <div class="skill-group glass" data-reveal="up" style="animation-delay:.3s">
+          <div class="sg-header"><i class="fas fa-robot"></i><h3>AI &amp; Cloud</h3></div>
+          <div class="skill-cards">
+            <div class="sk-card"><div class="sk-ico"><i class="fas fa-brain" style="color:#10a37f"></i></div><span>OpenAI API</span><div class="sk-bar"><div class="sk-fill" data-w="72" style="--c:#10a37f"></div></div></div>
+            <div class="sk-card"><div class="sk-ico"><i class="devicon-firebase-plain colored"></i></div><span>Firebase</span><div class="sk-bar"><div class="sk-fill" data-w="68" style="--c:#ffca28"></div></div></div>
+            <div class="sk-card"><div class="sk-ico"><i class="fas fa-microchip" style="color:#cc785c"></i></div><span>Claude AI</span><div class="sk-bar"><div class="sk-fill" data-w="75" style="--c:#cc785c"></div></div></div>
+          </div>
+          <!-- Icon cloud -->
+          <div class="skill-cloud">
+            <div class="cloud-pill"><i class="devicon-java-plain colored"></i></div>
+            <div class="cloud-pill"><i class="devicon-javascript-plain colored"></i></div>
+            <div class="cloud-pill"><i class="devicon-spring-plain colored"></i></div>
+            <div class="cloud-pill"><i class="devicon-mysql-plain colored"></i></div>
+            <div class="cloud-pill"><i class="devicon-git-plain colored"></i></div>
+            <div class="cloud-pill"><i class="devicon-github-original"></i></div>
+            <div class="cloud-pill"><i class="devicon-html5-plain colored"></i></div>
+            <div class="cloud-pill"><i class="devicon-css3-plain colored"></i></div>
+            <div class="cloud-pill"><i class="devicon-linux-plain colored"></i></div>
+            <div class="cloud-pill"><i class="devicon-vscode-plain colored"></i></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ EDUCATION ═══════════════ -->
+  <section id="education" class="section edu-section">
+    <div class="container">
+      <div class="sec-head">
+        <code class="sec-tag">// education.xml</code>
+        <h2 class="sec-title">Education</h2>
+        <div class="sec-divider"></div>
+      </div>
+      <div class="edu-wrap">
+        <div class="edu-card glass" data-reveal="up">
+          <div class="edu-icon-box"><i class="fas fa-university"></i></div>
+          <div class="edu-info">
+            <div class="edu-top">
+              <div>
+                <h3 class="edu-degree">B.Sc Mathematics (Honors)</h3>
+                <div class="edu-school"><i class="fas fa-building-columns"></i> Government College (Autonomous), Rajamahendravaram</div>
+              </div>
+              <div class="edu-cgpa-badge"><i class="fas fa-star"></i> CGPA 8.85</div>
+            </div>
+            <div class="edu-period"><i class="fas fa-calendar-range"></i> 2023 – Present</div>
+            <div class="edu-chips">
+              <span class="tag">Mathematics Honors</span>
+              <span class="tag">Statistics</span>
+              <span class="tag">Computer Applications</span>
+              <span class="tag">Autonomous Institution</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ GITHUB SECTION ═══════════════ -->
+  <section id="github" class="section gh-section">
+    <div class="container">
+      <div class="sec-head">
+        <code class="sec-tag">// github.fetch()</code>
+        <h2 class="sec-title">GitHub Activity</h2>
+        <div class="sec-divider"></div>
+      </div>
+
+      <div class="gh-layout">
+        <!-- Profile card -->
+        <div class="gh-profile-card glass" data-reveal="left">
+          <div class="gh-avatar-wrap">
+            <img src="https://avatars.githubusercontent.com/sidduvinaygolakoti" alt="GitHub Avatar" class="gh-avatar" id="ghAvatar" onerror="this.src='assets/images/profile.jpg'" />
+            <div class="gh-badge"><i class="fab fa-github"></i></div>
+          </div>
+          <h3 class="gh-username">sidduvinaygolakoti</h3>
+          <p class="gh-tagline">Java Full Stack Developer · Building in public</p>
+          <div class="gh-stats">
+            <div class="gh-stat"><span class="gh-stat-n">7</span><span class="gh-stat-l">Repos</span></div>
+            <div class="gh-stat"><span class="gh-stat-n">1</span><span class="gh-stat-l">Follower</span></div>
+            <div class="gh-stat"><span class="gh-stat-n">0</span><span class="gh-stat-l">Following</span></div>
+          </div>
+          <div class="gh-ctas">
+            <a href="https://github.com/sidduvinaygolakoti" target="_blank" class="btn btn-glow" id="ghViewProfile">
+              <i class="fab fa-github"></i> View GitHub
+            </a>
+            <a href="https://github.com/sidduvinaygolakoti?tab=repositories" target="_blank" class="btn btn-outline" id="ghViewRepos">
+              <i class="fas fa-folder-open"></i> All Repos
+            </a>
+          </div>
+        </div>
+
+        <!-- Repo cards -->
+        <div class="gh-repos" data-reveal="right">
+          <div class="repo-card glass" id="repo1">
+            <div class="repo-header">
+              <i class="fas fa-book-open repo-ico"></i>
+              <a href="https://github.com/sidduvinaygolakoti/movietickets" target="_blank" class="repo-name">movietickets</a>
+              <span class="repo-vis">Public</span>
+            </div>
+            <p class="repo-desc">Online movie ticket booking platform with authentication and seat selection.</p>
+            <div class="repo-meta">
+              <span class="repo-lang"><span class="lang-dot" style="background:#e34f26"></span>HTML</span>
+              <span class="repo-stars"><i class="fas fa-star"></i> 0</span>
+              <span class="repo-forks"><i class="fas fa-code-branch"></i> 0</span>
+            </div>
+          </div>
+
+          <div class="repo-card glass" id="repo2">
+            <div class="repo-header">
+              <i class="fas fa-book-open repo-ico"></i>
+              <a href="https://github.com/sidduvinaygolakoti/netflix-clone" target="_blank" class="repo-name">netflix-clone</a>
+              <span class="repo-vis">Public</span>
+            </div>
+            <p class="repo-desc">Pixel-perfect Netflix UI clone developed using HTML and CSS.</p>
+            <div class="repo-meta">
+              <span class="repo-lang"><span class="lang-dot" style="background:#e34f26"></span>HTML</span>
+              <span class="repo-stars"><i class="fas fa-star"></i> 0</span>
+              <span class="repo-forks"><i class="fas fa-code-branch"></i> 0</span>
+            </div>
+          </div>
+
+          <div class="repo-card glass" id="repo3">
+            <div class="repo-header">
+              <i class="fas fa-book-open repo-ico"></i>
+              <a href="https://github.com/sidduvinaygolakoti/sidduproject" target="_blank" class="repo-name">sidduproject</a>
+              <span class="repo-vis">Public</span>
+            </div>
+            <p class="repo-desc">Full-stack community reporting platform project.</p>
+            <div class="repo-meta">
+              <span class="repo-lang"><span class="lang-dot" style="background:#e34f26"></span>HTML</span>
+              <span class="repo-stars"><i class="fas fa-star"></i> 0</span>
+              <span class="repo-forks"><i class="fas fa-code-branch"></i> 0</span>
+            </div>
+          </div>
+
+          <div class="repo-card glass" id="repo4">
+            <div class="repo-header">
+              <i class="fas fa-book-open repo-ico"></i>
+              <a href="https://github.com/sidduvinaygolakoti/siddu-resume" target="_blank" class="repo-name">siddu-resume</a>
+              <span class="repo-vis">Public</span>
+            </div>
+            <p class="repo-desc">Resume repository — Java Full Stack Developer CV.</p>
+            <div class="repo-meta">
+              <span class="repo-lang"><span class="lang-dot" style="background:#3572a5"></span>PDF</span>
+              <span class="repo-stars"><i class="fas fa-star"></i> 0</span>
+              <span class="repo-forks"><i class="fas fa-code-branch"></i> 0</span>
+            </div>
+          </div>
+
+          <!-- Contribution heatmap -->
+          <div class="contrib-wrap glass" id="contribWrap">
+            <div class="contrib-header">
+              <i class="fas fa-fire"></i>
+              <span>Contribution Activity</span>
+            </div>
+            <div class="contrib-grid" id="contribGrid"></div>
+            <div class="contrib-legend">
+              <span>Less</span>
+              <div class="cl-box" style="background:rgba(255,255,255,0.05)"></div>
+              <div class="cl-box" style="background:rgba(0,212,255,0.2)"></div>
+              <div class="cl-box" style="background:rgba(0,212,255,0.5)"></div>
+              <div class="cl-box" style="background:rgba(0,212,255,0.8)"></div>
+              <div class="cl-box" style="background:#00d4ff"></div>
+              <span>More</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACT ═══════════════ -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="sec-head">
+        <code class="sec-tag">// contact.send()</code>
+        <h2 class="sec-title">Get In Touch</h2>
+        <div class="sec-divider"></div>
+        <p class="sec-sub">I'm actively looking for opportunities. Let's connect!</p>
+      </div>
+
+      <div class="contact-layout">
+        <div class="contact-info" data-reveal="left">
+          <h3 class="ci-h3">Let's Build Something Amazing</h3>
+          <p class="ci-p">Whether it's a job opportunity, a freelance project, or just a coffee chat — reach out anytime. I respond within 24 hours.</p>
+
+          <div class="ci-cards">
+            <a href="mailto:sidduvinay100@gmail.com" class="ci-card glass" id="ciEmail">
+              <div class="ci-card-ico"><i class="fas fa-envelope"></i></div>
+              <div class="ci-card-text">
+                <div class="ci-card-label">Email</div>
+                <div class="ci-card-val">sidduvinay100@gmail.com</div>
+              </div>
+              <i class="fas fa-arrow-right ci-arrow"></i>
+            </a>
+            <a href="https://github.com/sidduvinaygolakoti" target="_blank" class="ci-card glass" id="ciGH">
+              <div class="ci-card-ico"><i class="fab fa-github"></i></div>
+              <div class="ci-card-text">
+                <div class="ci-card-label">GitHub</div>
+                <div class="ci-card-val">github.com/sidduvinaygolakoti</div>
+              </div>
+              <i class="fas fa-arrow-right ci-arrow"></i>
+            </a>
+            <a href="#home" class="ci-card glass" id="ciPortfolio">
+              <div class="ci-card-ico"><i class="fas fa-globe"></i></div>
+              <div class="ci-card-text">
+                <div class="ci-card-label">Portfolio</div>
+                <div class="ci-card-val">sidduvinaykumar.dev</div>
+              </div>
+              <i class="fas fa-arrow-right ci-arrow"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" class="ci-card glass" id="ciLI">
+              <div class="ci-card-ico"><i class="fab fa-linkedin-in"></i></div>
+              <div class="ci-card-text">
+                <div class="ci-card-label">LinkedIn</div>
+                <div class="ci-card-val">Siddu Vinay Kumar</div>
+              </div>
+              <i class="fas fa-arrow-right ci-arrow"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-col" data-reveal="right">
+          <form class="contact-form glass" id="contactForm">
+            <h3 class="cf-title"><i class="fas fa-paper-plane"></i> Send a Message</h3>
+            <div class="cf-row">
+              <div class="cf-group">
+                <label for="cfName">Name</label>
+                <input type="text" id="cfName" placeholder="Your Name" required />
+              </div>
+              <div class="cf-group">
+                <label for="cfEmail">Email</label>
+                <input type="email" id="cfEmail" placeholder="your@email.com" required />
+              </div>
+            </div>
+            <div class="cf-group">
+              <label for="cfSubject">Subject</label>
+              <input type="text" id="cfSubject" placeholder="Job Opportunity / Project Collaboration" />
+            </div>
+            <div class="cf-group">
+              <label for="cfMsg">Message</label>
+              <textarea id="cfMsg" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-glow cf-submit" id="cfSubmit">
+              <span id="cfBtnText"><i class="fas fa-paper-plane"></i> Send Message</span>
+            </button>
+            <div class="cf-success" id="cfSuccess">
+              <i class="fas fa-check-circle"></i> Message sent! I'll reply within 24 hours.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ FOOTER ═══════════════ -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo"><span class="lb">&lt;</span>SVK<span class="lb">/&gt;</span></div>
+      <p class="footer-credit">Designed &amp; Developed by <span class="hl">Siddu Vinay Kumar</span></p>
+      <p class="footer-copy">© <span id="fyear"></span> — Java Full Stack Developer · Rajahmundry, AP</p>
+      <div class="footer-links">
+        <a href="mailto:sidduvinay100@gmail.com" class="s-ico" id="fEmail"><i class="fas fa-envelope"></i></a>
+        <a href="https://github.com/sidduvinaygolakoti" target="_blank" class="s-ico" id="fGH"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com" target="_blank" class="s-ico" id="fLI"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      <div class="footer-tech">Built with <i class="fas fa-heart" style="color:#ef4444"></i> using HTML · CSS · JavaScript · Three.js · GSAP</div>
+    </div>
+    <div class="footer-beam"></div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
